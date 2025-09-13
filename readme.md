@@ -1,35 +1,37 @@
 # 🧪 Invitro Parser
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![aiohttp](https://img.shields.io/badge/aiohttp-async-green)
-![pandas](https://img.shields.io/badge/pandas-Excel%20Export-orange)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)  
+![aiohttp](https://img.shields.io/badge/aiohttp-async-green)  
+![pandas](https://img.shields.io/badge/pandas-Excel%20Export-orange)  
+![License](https://img.shields.io/badge/license-MIT-green)  
 
-**Invitro Parser** — асинхронный парсер мед. анализов с сайта [invitro.ru](https://www.invitro.ru/).  
-Собирает все категории и подкатегории анализов по городам и выгружает результат в Excel.
+**Invitro Parser** — an asynchronous tool for collecting and structuring information about medical tests from [invitro.ru](https://www.invitro.ru/).  
+The program automatically scrapes categories and subcategories of tests by city and generates a final Excel report.  
 
----
-
-## ✨ Возможности
-- 📡 Асинхронные запросы к сайту Invitro (aiohttp + asyncio)  
-- 🏙️ Поддержка нескольких городов (из файла `cities.txt`)  
-- 📑 Сбор категорий, подкатегорий и всех анализов с характеристиками:  
-  - название  
-  - код анализа (ИНВИТРО)  
-  - код по номенклатуре МЗ РФ  
-  - срок выполнения  
-  - стоимость  
-- 📊 Экспорт в Excel:  
-  - отдельный лист для каждого города  
-  - автоширина колонок  
+> 💡 This project is a test and demo version developed for a client from Kazakhstan.  
 
 ---
 
-## 📂 Структура проекта
+## ✨ Features
+- 📡 Asynchronous requests to the Invitro website (aiohttp + asyncio)  
+- 🏙️ Multi-city support (list from `cities.txt`)  
+- 📑 Scraping categories, subcategories, and tests with key attributes:  
+  - test name  
+  - Invitro test code  
+  - Ministry of Health RF nomenclature code  
+  - processing time  
+  - price  
+- 📊 Automatic Excel export:  
+  - separate sheet for each city  
+  - auto-adjusted column widths for better readability  
+
+---
+
+## 📂 Project Structure
 ```
 .
-├── main.py # основной код парсера
-├── cities.txt # список городов (по одному в строке)
-├── analyses.xlsx # результат (создаётся после запуска)
-└── requirements.txt (опционально)
+├── main.py # main parser code
+├── cities.txt # list of cities (one per line)
+├── analyses.xlsx # output file with results (created after run)
+└── requirements.txt # project dependencies
 ```
